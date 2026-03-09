@@ -4,13 +4,13 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class LibraryTest {
-  @Test
-  void constructorWorks(){
-      Library book = new Library("Java", "Smith", 300, false, 14);
+    @Test
+    void constructorWorks(){
+        Library book = new Library("Java", "Smith", 300, false, 14);
 
-      assertEquals("Java", book.getTitle());
-      assertEquals("Smith", book.getAuthor());
-  }
+        assertEquals("Java", book.getTitle());
+        assertEquals("Smith", book.getAuthor());
+    }
 
 
     @Test
