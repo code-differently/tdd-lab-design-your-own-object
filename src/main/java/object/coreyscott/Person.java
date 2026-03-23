@@ -1,4 +1,4 @@
-package object.example;
+package object.coreyscott;
 
 
 public class Person {
